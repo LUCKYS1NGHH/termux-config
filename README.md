@@ -1,7 +1,7 @@
 # My termux config
 
 
-# What things changed
+## What things changed
 - Use JetBrains Nerd Font 
 - Make Beautiful Color Scheme 
 - Few changes in `termux.properties` config

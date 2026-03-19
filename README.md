@@ -12,7 +12,9 @@
 ---
 
 ## Screenshot
-![Example](screenshot.jpg)
+<p align="center">
+  <img src="screenshot.jpg" width="400">
+</p>
 
 
 ## Setup

@@ -6,7 +6,7 @@
 - Make Beautiful Color Scheme 
 - Few changes in `termux.properties` config
 
-> ![NOTE]
+> [!NOTE]
 > Please look inside `termux.properties` before setting up
 
 
